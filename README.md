@@ -17,7 +17,7 @@ curl https://api.8k4protocol.com/agents/21480/score?chain=base
 
 - [Website](https://8k4protocol.com)
 - [API Docs](https://8k4protocol.com/docs/)
-- [Live Stats](https://api.8k4protocol.com/stats)
+- [Live Stats](https://api.8k4protocol.com/stats/public)
 - [API Health](https://api.8k4protocol.com/health)
 - Contact: info@8k4protocol.com
 
